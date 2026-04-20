@@ -1,0 +1,46 @@
+# ===========================
+# Root .gitignore
+# ===========================
+
+# Environment / Secrets
+.env
+*.env
+!*.env.example
+
+# Maven build output
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+
+# Maven wrapper
+!**/mvnw
+!**/mvnw.cmd
+
+# Frontend build output
+**/dist/
+**/dist-ssr/
+
+# Node modules
+**/node_modules/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Spring Boot devtools restart file
+.spring-boot-devtools.properties
+
+application.properties
+
+.metadata/
