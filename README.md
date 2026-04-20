@@ -124,3 +124,4 @@ mybookmydoctor/
 - The database schema is auto-created on first run (`spring.jpa.hibernate.ddl-auto=update`).
 - Never commit your `.env` file — it is in `.gitignore`.
 - To disable AI features, simply leave `OPENAI_API_KEY` empty.
+# BookMyDoctor-App

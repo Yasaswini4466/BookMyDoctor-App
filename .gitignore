@@ -41,6 +41,6 @@ logs/
 # Spring Boot devtools restart file
 .spring-boot-devtools.properties
 
-application.properties
+
 
 .metadata/
